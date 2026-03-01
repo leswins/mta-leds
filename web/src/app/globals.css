@@ -1,0 +1,157 @@
+:root {
+  --background: #0f1117;
+  --foreground: #f6f7fb;
+  --card: #171b26;
+  --border: #2a3040;
+  --muted: #a8b0c2;
+  --accent: #2f80ed;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.page-shell {
+  min-height: 100vh;
+  display: grid;
+  gap: 1rem;
+  padding: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  padding: 1rem;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.stack {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.heading-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.row-editor {
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  padding: 0.75rem;
+  display: grid;
+  gap: 0.5rem;
+}
+
+label {
+  display: grid;
+  gap: 0.25rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+input,
+select,
+button {
+  border: 1px solid var(--border);
+  background: #111523;
+  color: var(--foreground);
+  border-radius: 0.4rem;
+  padding: 0.5rem;
+  font: inherit;
+}
+
+button {
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.error {
+  color: #ff8181;
+}
+
+.led-preview {
+  background: #020204;
+  border: 1px solid #2f3547;
+  border-radius: 0.5rem;
+  padding: 0.75rem;
+  display: grid;
+  gap: 0.5rem;
+  font-family: "SFMono-Regular", Consolas, monospace;
+}
+
+.preview-row {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.badge {
+  background: #0d8d76;
+  color: #ffffff;
+  border-radius: 999px;
+  min-width: 1.75rem;
+  text-align: center;
+  padding: 0.25rem 0.5rem;
+  font-weight: 700;
+}
+
+.preview-main {
+  display: flex;
+  justify-content: space-between;
+  color: #fdf4a3;
+}
+
+.preview-station {
+  grid-column: span 2;
+  color: #dce5ff;
+  font-size: 0.85rem;
+}
+
+.divider {
+  height: 1px;
+  background: #3d4460;
+}
